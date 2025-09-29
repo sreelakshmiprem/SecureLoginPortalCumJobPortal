@@ -1,0 +1,6 @@
+@SecureLoginPortal_HostAddress = http://localhost:5250
+
+GET {{SecureLoginPortal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
